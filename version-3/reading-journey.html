@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f1e7">
+    <title>Little Book Nook — Reading Journey</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="screen screen--journey" aria-label="Little Book Nook, Reading Journey">
+      <div class="background-art" aria-hidden="true">
+        <img class="journey-blob journey-blob--sage" src="assets/figma-bg-journey-sage.svg" alt="">
+        <img class="journey-blob journey-blob--pink" src="assets/figma-bg-pink.svg" alt="">
+      </div>
+
+      <div class="screen__content screen__content--journey">
+        <div class="status-bar" aria-label="9:41">
+          <span class="status-bar__time">9:41</span>
+          <div class="status-bar__icons" aria-hidden="true">
+            <span class="signal"><i></i><i></i><i></i></span>
+            <span class="battery"></span>
+          </div>
+        </div>
+
+        <header class="journey-header">
+          <h1>My Reading Journey</h1>
+          <p>Every page brings you somewhere new.</p>
+        </header>
+        <img class="journey-bunny" src="assets/figma-bunny.svg" alt="" aria-hidden="true">
+
+        <section class="goal-card" aria-label="Reading goal: 12 of 24 books completed this year">
+          <div class="goal-ring" aria-hidden="true">
+            <img class="goal-ring__track" src="assets/figma-goal-ring-track.svg" alt="">
+            <span class="goal-ring__progress">
+              <span class="goal-ring__progress-half">
+                <img src="assets/figma-goal-ring-progress.svg" alt="">
+              </span>
+            </span>
+            <span class="goal-ring__count">12/24</span>
+            <span class="goal-ring__label">books</span>
+          </div>
+          <div class="goal-card__content">
+            <h2>Reading Goal <img src="assets/figma-sparkle.svg" alt="" aria-hidden="true"></h2>
+            <p>12 of 24 books completed this year</p>
+            <div class="goal-progress" aria-hidden="true"><span></span></div>
+            <p class="goal-card__encouragement">
+              <img src="assets/figma-heart.svg" alt="" aria-hidden="true">
+              Halfway there — keep turning pages!
+            </p>
+          </div>
+        </section>
+
+        <section class="reading-stats" aria-label="Reading statistics">
+          <article class="reading-stat">
+            <span class="reading-stat__icon reading-stat__icon--sage"><img src="assets/figma-stat-books.svg" alt=""></span>
+            <div><strong>12</strong><span>Total books read</span></div>
+          </article>
+          <article class="reading-stat">
+            <span class="reading-stat__icon reading-stat__icon--pink"><img src="assets/figma-stat-pages.svg" alt=""></span>
+            <div><strong>3,846</strong><span>Pages read</span></div>
+          </article>
+          <article class="reading-stat">
+            <span class="reading-stat__icon reading-stat__icon--caramel"><img src="assets/figma-stat-streak.svg" alt=""></span>
+            <div><strong>7 days</strong><span>Reading streak</span></div>
+          </article>
+          <article class="reading-stat">
+            <span class="reading-stat__icon reading-stat__icon--sage"><img src="assets/figma-stat-genre.svg" alt=""></span>
+            <div><strong>Classics</strong><span>Favorite genre</span></div>
+          </article>
+        </section>
+
+        <section class="monthly-chart" aria-labelledby="monthly-chart-title">
+          <div class="monthly-chart__heading">
+            <h2 id="monthly-chart-title">Books Read per Month</h2>
+            <span>2026</span>
+          </div>
+          <ol class="monthly-chart__months" aria-label="Books read per month in 2026">
+            <li aria-label="January, 1 book"><span>1</span><i class="chart-bar chart-bar--one"></i><small>J</small></li>
+            <li aria-label="February, 2 books"><span>2</span><i class="chart-bar chart-bar--two"></i><small>F</small></li>
+            <li aria-label="March, 1 book"><span>1</span><i class="chart-bar chart-bar--one"></i><small>M</small></li>
+            <li aria-label="April, 0 books"><i class="chart-bar chart-bar--none"></i><small>A</small></li>
+            <li aria-label="May, 2 books"><span>2</span><i class="chart-bar chart-bar--two"></i><small>M</small></li>
+            <li aria-label="June, 1 book"><span>1</span><i class="chart-bar chart-bar--one"></i><small>J</small></li>
+            <li aria-label="July, 2 books"><span>2</span><i class="chart-bar chart-bar--two"></i><small>J</small></li>
+            <li aria-label="August, 1 book"><span>1</span><i class="chart-bar chart-bar--one"></i><small>A</small></li>
+            <li aria-label="September, 0 books"><i class="chart-bar chart-bar--none"></i><small>S</small></li>
+            <li aria-label="October, 1 book"><span>1</span><i class="chart-bar chart-bar--one"></i><small>O</small></li>
+            <li aria-label="November, 1 book"><span>1</span><i class="chart-bar chart-bar--one"></i><small>N</small></li>
+            <li aria-label="December, 0 books"><i class="chart-bar chart-bar--none"></i><small>D</small></li>
+          </ol>
+        </section>
+
+        <section class="reading-achievements" aria-labelledby="achievements-title">
+          <h2 id="achievements-title">Reading Achievements <img src="assets/figma-sparkle.svg" alt="" aria-hidden="true"></h2>
+          <ul>
+            <li><span class="achievement-icon achievement-icon--sage"><img src="assets/figma-achievement-first-book.svg" alt=""></span><span>First Book</span></li>
+            <li><span class="achievement-icon achievement-icon--pink"><img src="assets/figma-achievement-bookworm.svg" alt=""></span><span>Bookworm</span></li>
+            <li><span class="achievement-icon achievement-icon--caramel"><img src="assets/figma-achievement-streak.svg" alt=""></span><span>Seven-Day Streak</span></li>
+            <li><span class="achievement-icon achievement-icon--white"><img src="assets/figma-achievement-night-owl.svg" alt=""></span><span>Night Owl</span></li>
+          </ul>
+        </section>
+
+        <section class="favorite-books" aria-labelledby="favorite-books-title">
+          <h2 id="favorite-books-title">
+            Favorite Books
+            <img src="assets/figma-heart.svg" alt="" aria-hidden="true">
+            <img src="assets/figma-flower.svg" alt="" aria-hidden="true">
+          </h2>
+          <ul>
+            <li>
+              <div class="favorite-book-cover favorite-book-cover--sage">
+                <span class="favorite-book-cover__spine"></span>
+                <img src="assets/figma-favorite-cover-pride.svg" alt="" class="favorite-book-cover__art">
+                <span>Pride and Prejudice</span>
+              </div>
+              <span class="favorite-book-rating" aria-label="5 out of 5 stars">
+                <img src="assets/figma-star-filled.svg" alt=""><img src="assets/figma-star-filled.svg" alt="">
+                <img src="assets/figma-star-filled.svg" alt=""><img src="assets/figma-star-filled.svg" alt="">
+                <img src="assets/figma-star-filled.svg" alt="">
+              </span>
+            </li>
+            <li>
+              <div class="favorite-book-cover favorite-book-cover--rose">
+                <span class="favorite-book-cover__spine"></span>
+                <img src="assets/figma-favorite-cover-women.svg" alt="" class="favorite-book-cover__art">
+                <span>Little Women</span>
+              </div>
+              <span class="favorite-book-rating" aria-label="5 out of 5 stars">
+                <img src="assets/figma-star-filled.svg" alt=""><img src="assets/figma-star-filled.svg" alt="">
+                <img src="assets/figma-star-filled.svg" alt=""><img src="assets/figma-star-filled.svg" alt="">
+                <img src="assets/figma-star-filled.svg" alt="">
+              </span>
+            </li>
+            <li>
+              <div class="favorite-book-cover favorite-book-cover--mustard">
+                <span class="favorite-book-cover__spine"></span>
+                <img src="assets/figma-favorite-cover-gatsby.svg" alt="" class="favorite-book-cover__art">
+                <span>The Great Gatsby</span>
+              </div>
+              <span class="favorite-book-rating" aria-label="4 out of 5 stars">
+                <img src="assets/figma-star-filled.svg" alt=""><img src="assets/figma-star-filled.svg" alt="">
+                <img src="assets/figma-star-filled.svg" alt=""><img src="assets/figma-star-filled.svg" alt="">
+                <img src="assets/figma-star-empty.svg" alt="">
+              </span>
+            </li>
+            <li>
+              <div class="favorite-book-cover favorite-book-cover--plum">
+                <span class="favorite-book-cover__spine"></span>
+                <img src="assets/figma-favorite-cover-jane.svg" alt="" class="favorite-book-cover__art">
+                <span>Jane Eyre</span>
+              </div>
+              <span class="favorite-book-rating" aria-label="5 out of 5 stars">
+                <img src="assets/figma-star-filled.svg" alt=""><img src="assets/figma-star-filled.svg" alt="">
+                <img src="assets/figma-star-filled.svg" alt=""><img src="assets/figma-star-filled.svg" alt="">
+                <img src="assets/figma-star-filled.svg" alt="">
+              </span>
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <nav class="bottom-navigation" aria-label="Primary">
+        <ul class="bottom-navigation__items">
+          <li class="nav-slot">
+            <a class="nav-item" href="index.html">
+              <span class="nav-item__icon"><img src="assets/figma-nav-library.svg" alt=""></span>
+              <span>My Library</span>
+            </a>
+          </li>
+          <li class="nav-slot">
+            <a class="nav-item" href="my-book-collection.html">
+              <span class="nav-item__icon"><img src="assets/figma-nav-manage-inactive.svg" alt=""></span>
+              <span>Manage Books</span>
+            </a>
+          </li>
+          <li class="nav-slot">
+            <a class="nav-item nav-item--active" href="reading-journey.html" aria-current="page">
+              <span class="nav-item__icon"><img src="assets/figma-nav-progress-active.svg" alt=""></span>
+              <span>Progress</span>
+            </a>
+          </li>
+        </ul>
+        <div class="home-indicator" aria-hidden="true"></div>
+      </nav>
+    </main>
+  </body>
+</html>

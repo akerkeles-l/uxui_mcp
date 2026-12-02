@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="49" height="37.72" viewBox="0 0 49 37.72" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Cover Art">
+<mask id="stroke0_0_331" fill="white">
+<path d="M24.5 0.4656L41.405 17.3706L24.5 34.2756L7.595 17.3706L24.5 0.4656Z"/>
+</mask>
+<path id="Diamond Outer" d="M24.5 0.4656L41.405 17.3706L24.5 34.2756L7.595 17.3706L24.5 0.4656Z" stroke-width="2" stroke="#FFFDF9" mask="url(#stroke0_0_331)"/>
+<path id="Diamond Inner" d="M24.5 7.8156L34.055 17.3706L24.5 26.9256L14.945 17.3706L24.5 7.8156Z" fill="#E9D8BD"/>
+<rect id="Deco Line" x="7.35" y="32.72" width="34.3" height="1" fill="#FFFDF9"/>
+</g>
+</svg>

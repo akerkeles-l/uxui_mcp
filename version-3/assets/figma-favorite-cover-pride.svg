@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="39.2" height="30.176" viewBox="0 0 39.2 30.176" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Cover Art" clip-path="url(#clip0_0_254)">
+<rect id="Frame Border" x="2.8" y="0.4" width="33.6" height="26.976" rx="2" stroke-width="0.8" stroke="#FFFDF9"/>
+<circle id="Sun" cx="25.48" cy="7.72248" r="4.998" fill="#FFFDF9"/>
+<ellipse id="Hill Back" cx="3.92" cy="26.648" rx="13.72" ry="5.88" fill="#FFFDF9"/>
+<ellipse id="Hill" cx="19.6" cy="30.5288" rx="21.56" ry="7.644" fill="#FFFDF9"/>
+</g>
+<defs>
+<clipPath id="clip0_0_254">
+<rect width="39.2" height="30.176" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f1e7">
+    <title>Little Book Nook — My Library</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="screen" aria-label="Little Book Nook, My Library">
+      <div class="background-art" aria-hidden="true">
+        <img class="background-art__shape background-art__shape--pink" src="assets/background-pink.svg" alt="">
+        <img class="background-art__shape background-art__shape--sage" src="assets/background-sage.svg" alt="">
+        <img class="background-art__shape background-art__shape--caramel" src="assets/background-caramel.svg" alt="">
+      </div>
+
+      <div class="screen__content">
+        <div class="status-bar" aria-label="9:41">
+          <span class="status-bar__time">9:41</span>
+          <div class="status-bar__icons" aria-hidden="true">
+            <span class="signal">
+              <i></i><i></i><i></i>
+            </span>
+            <span class="battery"></span>
+          </div>
+        </div>
+
+        <header class="library-header">
+          <div class="library-header__brand-row">
+            <div class="brand">
+              <h1>Little Book Nook</h1>
+              <img class="brand__flower" src="assets/flower.svg" alt="">
+              <img class="brand__heart" src="assets/heart.svg" alt="">
+            </div>
+            <img class="profile-avatar" src="assets/profile-avatar.svg" alt="Profile">
+          </div>
+          <h2>Your cozy reading corner</h2>
+          <p>A little space for stories, slow mornings and new adventures.</p>
+        </header>
+
+        <section class="reading-overview" aria-label="Reading overview">
+          <article class="stat-card stat-card--finished">
+            <p class="stat-card__value">12</p>
+            <h3>Books Finished</h3>
+          </article>
+          <article class="stat-card stat-card--reading">
+            <p class="stat-card__value">3</p>
+            <h3>Currently Reading</h3>
+          </article>
+          <article class="stat-card stat-card--want">
+            <p class="stat-card__value">8</p>
+            <h3>Want to Read</h3>
+          </article>
+        </section>
+
+        <div class="bookshelves-heading">
+          <h2>My Bookshelves</h2>
+          <img src="assets/sparkle.svg" alt="" aria-hidden="true">
+        </div>
+
+        <div class="bookshelves">
+          <section class="bookshelf bookshelf--finished" aria-labelledby="finished-title">
+            <header class="bookshelf__header">
+              <h3 id="finished-title">Finished Books</h3>
+              <p>Stories that have found their ending.</p>
+            </header>
+            <div class="shelf-unit shelf-unit--short">
+              <ul class="book-row book-row--finished" aria-label="Finished books">
+                <li class="book-cover book-cover--sage" aria-label="Pride and Prejudice">
+                  <span class="book-cover__spine"></span>
+                  <span class="book-cover__highlight"></span>
+                  <span class="book-cover__title">Pride and<br>Prejudice</span>
+                  <img class="book-cover__art book-cover__art--frame" src="assets/cover-art-frame.svg" alt="">
+                </li>
+                <li class="book-cover book-cover--rose" aria-label="Little Women">
+                  <span class="book-cover__spine"></span>
+                  <span class="book-cover__highlight"></span>
+                  <span class="book-cover__title">Little Women</span>
+                  <img class="book-cover__art book-cover__art--floral" src="assets/cover-art-floral.svg" alt="">
+                </li>
+                <li class="book-cover book-cover--mustard" aria-label="The Great Gatsby">
+                  <span class="book-cover__spine"></span>
+                  <span class="book-cover__highlight"></span>
+                  <span class="book-cover__title">The Great<br>Gatsby</span>
+                  <img class="book-cover__art book-cover__art--floral" src="assets/cover-art-gatsby.svg" alt="">
+                </li>
+                <li class="book-cover book-cover--terracotta" aria-label="Persuasion">
+                  <span class="book-cover__spine"></span>
+                  <span class="book-cover__highlight"></span>
+                  <span class="book-cover__title">Persuasion</span>
+                  <img class="book-cover__art book-cover__art--floral" src="assets/cover-art-persuasion.svg" alt="">
+                </li>
+                <li class="book-cover book-cover--plum" aria-label="Jane Eyre">
+                  <span class="book-cover__spine"></span>
+                  <span class="book-cover__highlight"></span>
+                  <span class="book-cover__title">Jane Eyre</span>
+                  <img class="book-cover__art book-cover__art--floral" src="assets/cover-art-jane-eyre.svg" alt="">
+                </li>
+                <li class="shelf-plant" aria-hidden="true">
+                  <img src="assets/plant.svg" alt="">
+                </li>
+              </ul>
+              <div class="shelf-plank" aria-hidden="true"></div>
+            </div>
+          </section>
+
+          <section class="bookshelf bookshelf--reading" aria-labelledby="reading-title">
+            <header class="bookshelf__header">
+              <h3 id="reading-title">Currently Reading</h3>
+              <p>Little adventures happening right now.</p>
+            </header>
+            <div class="shelf-unit shelf-unit--reading">
+              <ul class="reading-row" aria-label="Books currently being read">
+                <li class="reading-card" aria-label="The Secret Garden, 65 percent read">
+                  <div class="book-cover book-cover--teal book-cover--large">
+                    <span class="book-cover__spine"></span>
+                    <span class="book-cover__highlight"></span>
+                    <span class="book-cover__title">The Secret<br>Garden</span>
+                    <img class="book-cover__art book-cover__art--large" src="assets/cover-art-secret-garden.svg" alt="">
+                  </div>
+                  <div class="reading-card__progress" aria-hidden="true"><span style="--progress:65%"></span></div>
+                  <p class="reading-card__percentage">65%</p>
+                </li>
+                <li class="reading-card" aria-label="Emma, 32 percent read">
+                  <div class="book-cover book-cover--mustard book-cover--large">
+                    <span class="book-cover__spine"></span>
+                    <span class="book-cover__highlight"></span>
+                    <span class="book-cover__title">Emma</span>
+                    <img class="book-cover__art book-cover__art--large" src="assets/cover-art-emma.svg" alt="">
+                  </div>
+                  <div class="reading-card__progress" aria-hidden="true"><span style="--progress:32%"></span></div>
+                  <p class="reading-card__percentage">32%</p>
+                </li>
+                <li class="reading-card" aria-label="Sense and Sensibility, 80 percent read">
+                  <div class="book-cover book-cover--blue book-cover--large">
+                    <span class="book-cover__spine"></span>
+                    <span class="book-cover__highlight"></span>
+                    <span class="book-cover__title">Sense and<br>Sensibility</span>
+                    <img class="book-cover__art book-cover__art--large" src="assets/cover-art-sense-and-sensibility.svg" alt="">
+                  </div>
+                  <div class="reading-card__progress" aria-hidden="true"><span style="--progress:80%"></span></div>
+                  <p class="reading-card__percentage">80%</p>
+                </li>
+              </ul>
+              <div class="reading-decor" aria-hidden="true">
+                <img class="reading-decor__flower" src="assets/flower.svg" alt="">
+                <img class="reading-decor__sparkle" src="assets/sparkle.svg" alt="">
+                <img class="reading-decor__heart" src="assets/heart.svg" alt="">
+                <img class="reading-decor__plant" src="assets/plant.svg" alt="">
+              </div>
+              <div class="shelf-plank shelf-plank--reading" aria-hidden="true"></div>
+            </div>
+          </section>
+
+          <section class="bookshelf bookshelf--want" aria-labelledby="want-title">
+            <header class="bookshelf__header">
+              <h3 id="want-title">Want to Read</h3>
+              <p>Stories waiting patiently for you.</p>
+            </header>
+            <div class="shelf-unit shelf-unit--short">
+              <ul class="want-row" aria-label="Books to read">
+                <li class="book-cover book-cover--teal" aria-label="Alice in Wonderland">
+                  <span class="book-cover__spine"></span>
+                  <span class="book-cover__highlight"></span>
+                  <span class="book-cover__title">Alice in<br>Wonderland</span>
+                  <img class="book-cover__art book-cover__art--floral" src="assets/cover-art-floral.svg" alt="">
+                </li>
+                <li class="book-cover book-cover--blue" aria-label="Peter Pan">
+                  <span class="book-cover__spine"></span>
+                  <span class="book-cover__highlight"></span>
+                  <span class="book-cover__title">Peter Pan</span>
+                  <img class="book-cover__art book-cover__art--frame" src="assets/cover-art-frame.svg" alt="">
+                </li>
+                <li class="book-cover book-cover--terracotta" aria-label="Anne of Green Gables">
+                  <span class="book-cover__spine"></span>
+                  <span class="book-cover__highlight"></span>
+                  <span class="book-cover__title">Anne of<br>Green Gables</span>
+                  <img class="book-cover__art book-cover__art--floral" src="assets/cover-art-floral.svg" alt="">
+                </li>
+                <li class="book-stack-tea" aria-hidden="true">
+                  <img class="book-stack-tea__cup" src="assets/teacup.svg" alt="">
+                  <img class="book-stack-tea__stack" src="assets/book-stack.svg" alt="">
+                </li>
+                <li class="sleeping-cat" aria-hidden="true">
+                  <span class="sleeping-cat__z">z Z</span>
+                  <img class="sleeping-cat__blanket" src="assets/blanket.svg" alt="">
+                  <img class="sleeping-cat__cat" src="assets/sleeping-cat.svg" alt="">
+                </li>
+              </ul>
+              <div class="shelf-plank" aria-hidden="true"></div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <nav class="bottom-navigation" aria-label="Primary">
+        <ul class="bottom-navigation__items">
+          <li class="nav-item nav-item--active" aria-current="page">
+            <span class="nav-item__icon"><img src="assets/nav-library.svg" alt=""></span>
+            <span>My Library</span>
+          </li>
+          <li class="nav-item">
+            <span class="nav-item__icon"><img src="assets/nav-manage-books.svg" alt=""></span>
+            <span>Manage Books</span>
+          </li>
+          <li class="nav-item">
+            <span class="nav-item__icon"><img src="assets/nav-progress.svg" alt=""></span>
+            <span>Progress</span>
+          </li>
+        </ul>
+        <div class="home-indicator" aria-hidden="true"></div>
+      </nav>
+    </main>
+  </body>
+</html>

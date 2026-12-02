@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f1e7">
+    <title>Little Book Nook — My Book Collection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="screen screen--collection" aria-label="Little Book Nook, My Book Collection">
+      <div class="background-art" aria-hidden="true">
+        <img class="collection-blob collection-blob--pink" src="assets/figma-bg-pink.svg" alt="">
+        <img class="collection-blob collection-blob--sage" src="assets/figma-bg-collection-sage.svg" alt="">
+      </div>
+
+      <div class="screen__content screen__content--collection">
+        <div class="status-bar" aria-label="9:41">
+          <span class="status-bar__time">9:41</span>
+          <div class="status-bar__icons" aria-hidden="true">
+            <span class="signal"><i></i><i></i><i></i></span>
+            <span class="battery"></span>
+          </div>
+        </div>
+
+        <header class="collection-header">
+          <div class="collection-header__title">
+            <h1>My Book Collection</h1>
+            <img class="collection-header__flower" src="assets/figma-flower.svg" alt="">
+            <img class="collection-header__sparkle" src="assets/figma-sparkle.svg" alt="">
+          </div>
+          <p>Every story has its own little place.</p>
+        </header>
+
+        <label class="collection-search">
+          <img src="assets/figma-search.svg" alt="" aria-hidden="true">
+          <input type="search" name="book-search" autocomplete="off" placeholder="Search by title or author" aria-label="Search by title or author">
+        </label>
+
+        <div class="collection-filter" aria-label="Filter by status">
+          <span class="collection-filter__label">Status</span>
+          <span class="filter-chip filter-chip--selected">All</span>
+          <span class="filter-chip">Finished</span>
+          <span class="filter-chip">Reading</span>
+          <span class="filter-chip">Want to Read</span>
+        </div>
+
+        <div class="collection-filter" aria-label="Filter by genre">
+          <span class="collection-filter__label">Genre</span>
+          <span class="filter-chip">All</span>
+          <span class="filter-chip filter-chip--selected">Classics</span>
+          <span class="filter-chip">Romance</span>
+          <span class="filter-chip">Adventure</span>
+        </div>
+
+        <button class="collection-add-book" id="add-book-open" type="button" aria-haspopup="dialog" aria-controls="add-book-dialog">
+          <img src="assets/figma-plus.svg" alt="" aria-hidden="true">
+          <span>Add a Book</span>
+        </button>
+
+        <ul class="collection-books" aria-label="Books in your collection">
+          <li class="collection-book">
+            <div class="collection-book__cover collection-book__cover--sage">
+              <span class="collection-book__spine"></span>
+              <img src="assets/figma-cover-pride.svg" alt="" class="collection-book__cover-art">
+              <span class="collection-book__cover-title">Pride and Prejudice</span>
+            </div>
+            <div class="collection-book__info">
+              <h2>Pride and Prejudice</h2>
+              <p>Jane Austen</p>
+              <div class="collection-book__rating" aria-label="5 out of 5 stars">
+                <img src="assets/figma-star-filled.svg" alt=""><img src="assets/figma-star-filled.svg" alt="">
+                <img src="assets/figma-star-filled.svg" alt=""><img src="assets/figma-star-filled.svg" alt="">
+                <img src="assets/figma-star-filled.svg" alt="">
+              </div>
+            </div>
+            <div class="collection-book__meta">
+              <span class="book-status book-status--finished"><img src="assets/figma-status-finished.svg" alt="">Finished</span>
+              <span>279 pages</span>
+            </div>
+          </li>
+
+          <li class="collection-book">
+            <div class="collection-book__cover collection-book__cover--teal">
+              <span class="collection-book__spine"></span>
+              <img src="assets/figma-cover-secret-garden.svg" alt="" class="collection-book__cover-art">
+              <span class="collection-book__cover-title">The Secret Garden</span>
+            </div>
+            <div class="collection-book__info">
+              <h2>The Secret Garden</h2>
+              <p>Frances Hodgson Burnett</p>
+              <div class="collection-book__rating" aria-label="4 out of 5 stars">
+                <img src="assets/figma-star-filled.svg" alt=""><img src="assets/figma-star-filled.svg" alt="">
+                <img src="assets/figma-star-filled.svg" alt=""><img src="assets/figma-star-filled.svg" alt="">
+                <img src="assets/figma-star-empty.svg" alt="">
+              </div>
+            </div>
+            <div class="collection-book__meta">
+              <span class="book-status book-status--reading"><img src="assets/figma-status-reading.svg" alt="">Reading</span>
+              <span>331 pages</span>
+            </div>
+          </li>
+
+          <li class="collection-book">
+            <div class="collection-book__cover collection-book__cover--rose">
+              <span class="collection-book__spine"></span>
+              <img src="assets/figma-cover-little-women.svg" alt="" class="collection-book__cover-art">
+              <span class="collection-book__cover-title">Little Women</span>
+            </div>
+            <div class="collection-book__info">
+              <h2>Little Women</h2>
+              <p>Louisa May Alcott</p>
+              <div class="collection-book__rating" aria-label="5 out of 5 stars">
+                <img src="assets/figma-star-filled.svg" alt=""><img src="assets/figma-star-filled.svg" alt="">
+                <img src="assets/figma-star-filled.svg" alt=""><img src="assets/figma-star-filled.svg" alt="">
+                <img src="assets/figma-star-filled.svg" alt="">
+              </div>
+            </div>
+            <div class="collection-book__meta">
+              <span class="book-status book-status--finished"><img src="assets/figma-status-finished.svg" alt="">Finished</span>
+              <span>449 pages</span>
+            </div>
+          </li>
+
+          <li class="collection-book">
+            <div class="collection-book__cover collection-book__cover--mustard">
+              <span class="collection-book__spine"></span>
+              <img src="assets/figma-cover-gatsby.svg" alt="" class="collection-book__cover-art">
+              <span class="collection-book__cover-title">The Great Gatsby</span>
+            </div>
+            <div class="collection-book__info">
+              <h2>The Great Gatsby</h2>
+              <p>F. Scott Fitzgerald</p>
+              <div class="collection-book__rating" aria-label="4 out of 5 stars">
+                <img src="assets/figma-star-filled.svg" alt=""><img src="assets/figma-star-filled.svg" alt="">
+                <img src="assets/figma-star-filled.svg" alt=""><img src="assets/figma-star-filled.svg" alt="">
+                <img src="assets/figma-star-empty.svg" alt="">
+              </div>
+            </div>
+            <div class="collection-book__meta">
+              <span class="book-status book-status--finished"><img src="assets/figma-status-finished.svg" alt="">Finished</span>
+              <span>180 pages</span>
+            </div>
+          </li>
+
+          <li class="collection-book">
+            <div class="collection-book__cover collection-book__cover--terracotta">
+              <span class="collection-book__spine"></span>
+              <img src="assets/figma-cover-secret-garden.svg" alt="" class="collection-book__cover-art">
+              <span class="collection-book__cover-title">Anne of Green Gables</span>
+            </div>
+            <div class="collection-book__info">
+              <h2>Anne of Green Gables</h2>
+              <p>L. M. Montgomery</p>
+              <div class="collection-book__rating" aria-label="Not rated">
+                <img src="assets/figma-star-empty-alt.svg" alt=""><img src="assets/figma-star-empty-alt.svg" alt="">
+                <img src="assets/figma-star-empty-alt.svg" alt=""><img src="assets/figma-star-empty-alt.svg" alt="">
+                <img src="assets/figma-star-empty-alt.svg" alt="">
+              </div>
+            </div>
+            <div class="collection-book__meta">
+              <span class="book-status book-status--want"><img src="assets/figma-status-want.svg" alt="">Want to Read</span>
+              <span>320 pages</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <nav class="bottom-navigation" aria-label="Primary">
+        <ul class="bottom-navigation__items">
+          <li class="nav-slot">
+            <a class="nav-item" href="index.html">
+              <span class="nav-item__icon"><img src="assets/figma-nav-library.svg" alt=""></span>
+              <span>My Library</span>
+            </a>
+          </li>
+          <li class="nav-slot">
+            <a class="nav-item nav-item--active" href="my-book-collection.html" aria-current="page">
+              <span class="nav-item__icon"><img src="assets/figma-nav-manage-active.svg" alt=""></span>
+              <span>Manage Books</span>
+            </a>
+          </li>
+          <li class="nav-slot">
+            <a class="nav-item" href="reading-journey.html">
+              <span class="nav-item__icon"><img src="assets/figma-nav-progress-inactive.svg" alt=""></span>
+              <span>Progress</span>
+            </a>
+          </li>
+        </ul>
+        <div class="home-indicator" aria-hidden="true"></div>
+      </nav>
+
+      <dialog class="add-book-modal" id="add-book-dialog" aria-labelledby="add-book-title" aria-describedby="add-book-description">
+        <section class="add-book-modal__sheet">
+          <div class="add-book-modal__handle-wrap" aria-hidden="true">
+            <span class="add-book-modal__handle"></span>
+          </div>
+
+          <header class="add-book-modal__header">
+            <div>
+              <h2 class="add-book-modal__title" id="add-book-title">
+                Add a Book
+                <img src="assets/figma-flower.svg" alt="">
+                <img src="assets/figma-sparkle.svg" alt="">
+              </h2>
+              <p class="add-book-modal__description" id="add-book-description">Tuck a new story into your little library.</p>
+            </div>
+            <button class="add-book-modal__close" type="button" data-close-add-book aria-label="Close Add a Book dialog">
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                <path d="M4 4l8 8M12 4l-8 8" />
+              </svg>
+            </button>
+          </header>
+
+          <div class="add-book-modal__cover-and-names">
+            <div class="add-book-modal__cover-upload" aria-label="Book Cover upload area">
+              <span class="add-book-modal__cover-plus" aria-hidden="true">
+                <svg viewBox="0 0 18 18" focusable="false">
+                  <path d="M9 3.75v10.5M3.75 9h10.5" />
+                </svg>
+              </span>
+              <span class="add-book-modal__cover-label">Book Cover</span>
+              <span class="add-book-modal__cover-hint">Tap to upload</span>
+            </div>
+
+            <div class="add-book-modal__name-fields">
+              <label class="add-book-modal__field">
+                <span>Book Title</span>
+                <input class="add-book-modal__control" type="text" name="title" value="Jane Eyre" autocomplete="off">
+              </label>
+              <label class="add-book-modal__field">
+                <span>Author</span>
+                <input class="add-book-modal__control" type="text" name="author" value="Charlotte Brontë" autocomplete="off">
+              </label>
+            </div>
+          </div>
+
+          <div class="add-book-modal__two-column">
+            <label class="add-book-modal__field">
+              <span>Genre</span>
+              <span class="add-book-modal__select-wrap">
+                <select class="add-book-modal__control" name="genre">
+                  <option selected>Classics</option>
+                  <option>Adventure</option>
+                  <option>Fantasy</option>
+                  <option>Romance</option>
+                  <option>Other</option>
+                </select>
+              </span>
+            </label>
+            <label class="add-book-modal__field">
+              <span>Number of Pages</span>
+              <input class="add-book-modal__control" type="number" name="pages" min="1" value="532">
+            </label>
+          </div>
+
+          <fieldset class="add-book-modal__status">
+            <legend>Reading Status</legend>
+            <div class="add-book-modal__status-options">
+              <span class="add-book-modal__status-option">
+                <input id="status-want-to-read" type="radio" name="reading-status" value="Want to Read">
+                <label for="status-want-to-read">Want to Read</label>
+              </span>
+              <span class="add-book-modal__status-option">
+                <input id="status-reading" type="radio" name="reading-status" value="Reading">
+                <label for="status-reading">Reading</label>
+              </span>
+              <span class="add-book-modal__status-option">
+                <input id="status-finished" type="radio" name="reading-status" value="Finished" checked>
+                <label for="status-finished">Finished</label>
+              </span>
+            </div>
+          </fieldset>
+
+          <div class="add-book-modal__two-column">
+            <label class="add-book-modal__field">
+              <span>Start Date</span>
+              <span class="add-book-modal__date-wrap">
+                <input class="add-book-modal__control" type="text" name="start-date" value="3 Oct 2026" autocomplete="off">
+                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                  <path d="M4.5 2.5v2M11.5 2.5v2M3 5.5h10M3.5 3.5h9a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1h-9a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1Z" />
+                </svg>
+              </span>
+            </label>
+            <label class="add-book-modal__field">
+              <span>Finish Date</span>
+              <span class="add-book-modal__date-wrap">
+                <input class="add-book-modal__control" type="text" name="finish-date" value="21 Nov 2026" autocomplete="off">
+                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                  <path d="M4.5 2.5v2M11.5 2.5v2M3 5.5h10M3.5 3.5h9a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1h-9a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1Z" />
+                </svg>
+              </span>
+            </label>
+          </div>
+
+          <div class="add-book-modal__field">
+            <span class="add-book-modal__field-label">Rating</span>
+            <div class="add-book-modal__rating" role="img" aria-label="4 out of 5 stars">
+              <img src="assets/figma-star-filled.svg" alt="">
+              <img src="assets/figma-star-filled.svg" alt="">
+              <img src="assets/figma-star-filled.svg" alt="">
+              <img src="assets/figma-star-filled.svg" alt="">
+              <img src="assets/figma-star-empty.svg" alt="">
+              <span>4 of 5</span>
+            </div>
+          </div>
+
+          <div class="add-book-modal__actions">
+            <button class="add-book-modal__cancel" type="button" data-close-add-book>Cancel</button>
+            <button class="add-book-modal__save" type="button">Save to My Library</button>
+          </div>
+        </section>
+      </dialog>
+    </main>
+
+    <script>
+      const addBookDialog = document.querySelector("#add-book-dialog");
+      const addBookOpenButton = document.querySelector("#add-book-open");
+
+      addBookOpenButton.addEventListener("click", () => addBookDialog.showModal());
+      addBookDialog.querySelectorAll("[data-close-add-book]").forEach((button) => {
+        button.addEventListener("click", () => addBookDialog.close());
+      });
+      addBookDialog.addEventListener("click", (event) => {
+        if (event.target === addBookDialog) addBookDialog.close();
+      });
+    </script>
+  </body>
+</html>
